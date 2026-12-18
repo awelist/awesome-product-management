@@ -75,6 +75,9 @@ Tools for measuring product performance, engagement, and business outcomes.
 Platforms for collecting, organizing, and acting on customer feedback.
 
 - [Canny](https://canny.io/) — Customer feedback and feature request platform.
+- Adds [FeedLog](https://feedlog.ai/) to the Chat & Support section. FeedLog is an open-source AI customer support tool for SaaS teams. It answers questions in an in-app widget, hands off unresolved chats to a shared inbox, and captures feature requests from support conversations.
+
+I work on the FeedLog team.
 - [UserVoice](https://www.uservoice.com/) — Product feedback and customer engagement platform.
 - [Qualtrics](https://www.qualtrics.com/) — Experience management and feedback platform.
 - [SurveyMonkey](https://www.surveymonkey.com/) — Survey and feedback collection platform.
