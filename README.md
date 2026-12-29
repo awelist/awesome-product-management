@@ -1,8 +1,24 @@
-# Awesome Product Management [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Product Management
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [Product Strategy](#product-strategy)
+- [Roadmapping & Prioritization](#roadmapping-prioritization)
+- [Product Discovery & Research](#product-discovery-research)
+- [Analytics & Product Intelligence](#analytics-product-intelligence)
+- [Customer Feedback & Voice of Customer](#customer-feedback-voice-of-customer)
+- [Product Documentation & Collaboration](#product-documentation-collaboration)
+- [Experimentation & Validation](#experimentation-validation)
+- [Product Management Platforms](#product-management-platforms)
+- [Learning Resources](#learning-resources)
+- [Communities](#communities)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, methodologies, platforms, books, communities, and resources for Product Management.
 
@@ -11,20 +27,6 @@ Product Management sits at the intersection of technology, business, design, and
 This list is intended for product managers, product owners, founders, entrepreneurs, UX professionals, business analysts, software teams, and anyone involved in building and managing products.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Product Strategy](#product-strategy)
-- [Roadmapping & Prioritization](#roadmapping--prioritization)
-- [Product Discovery & Research](#product-discovery--research)
-- [Analytics & Product Intelligence](#analytics--product-intelligence)
-- [Customer Feedback & Voice of Customer](#customer-feedback--voice-of-customer)
-- [Product Documentation & Collaboration](#product-documentation--collaboration)
-- [Experimentation & Validation](#experimentation--validation)
-- [Product Management Platforms](#product-management-platforms)
-- [Learning Resources](#learning-resources)
-- [Communities](#communities)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Product Strategy
 
@@ -157,4 +159,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
