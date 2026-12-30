@@ -1,6 +1,6 @@
 doc "Awesome Product Management" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of tools, frameworks, methodologies, platforms, books, communities, and resources for Product Management.
   |
@@ -8,7 +8,7 @@ doc "Awesome Product Management" {
   |
   | This list is intended for product managers, product owners, founders, entrepreneurs, UX professionals, business analysts, software teams, and anyone involved in building and managing products.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Product Strategy" {
@@ -122,16 +122,16 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Software Architecture](https://github.com/brandonhimpfen/awesome-software-architecture) — Architectural patterns, frameworks, tools, and resources for software systems.
-    | - [Awesome UX](https://github.com/brandonhimpfen/awesome-ux) — Resources, tools, and guides for improving user experience design.
-    | - [Awesome Design](https://github.com/brandonhimpfen/awesome-design) — Resources, tools, frameworks, and communities for design.
-    | - [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Tools, platforms, and frameworks for data analytics.
-    | - [Awesome Business Intelligence](https://github.com/brandonhimpfen/awesome-business-intelligence) — Tools and learning resources for Business Intelligence.
-    | - [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas) — Tools, frameworks, APIs, platforms, and learning resources for SaaS products.
-    | - [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — A general list of resources, libraries, and tools for artificial intelligence.
-    | - [Awesome Web Development](https://github.com/brandonhimpfen/awesome-web-development) — Frameworks, tools, and learning resources for modern web development.
-    | - [Awesome Mobile Development](https://github.com/brandonhimpfen/awesome-mobile-development) — Tools, frameworks, platforms, and resources for mobile development.
-    | - [Awesome Startup Resources](https://github.com/brandonhimpfen/awesome-startup-resources) — Resources for founders, startups, and early-stage companies.
+    | - [Awesome Software Architecture](https://github.com/awelist/awesome-software-architecture) — Architectural patterns, frameworks, tools, and resources for software systems.
+    | - [Awesome UX](https://github.com/awelist/awesome-ux) — Resources, tools, and guides for improving user experience design.
+    | - [Awesome Design](https://github.com/awelist/awesome-design) — Resources, tools, frameworks, and communities for design.
+    | - [Awesome Data Analytics](https://github.com/awelist/awesome-data-analytics) — Tools, platforms, and frameworks for data analytics.
+    | - [Awesome Business Intelligence](https://github.com/awelist/awesome-business-intelligence) — Tools and learning resources for Business Intelligence.
+    | - [Awesome SaaS](https://github.com/awelist/awesome-saas) — Tools, frameworks, APIs, platforms, and learning resources for SaaS products.
+    | - [Awesome AI](https://github.com/awelist/awesome-ai) — A general list of resources, libraries, and tools for artificial intelligence.
+    | - [Awesome Web Development](https://github.com/awelist/awesome-web-development) — Frameworks, tools, and learning resources for modern web development.
+    | - [Awesome Mobile Development](https://github.com/awelist/awesome-mobile-development) — Tools, frameworks, platforms, and resources for mobile development.
+    | - [Awesome Startup Resources](https://github.com/awelist/awesome-startup-resources) — Resources for founders, startups, and early-stage companies.
   }
 
   section "Contribute" {
